@@ -1,0 +1,6 @@
+//Constants 
+In Playwright automation framework constants are used to store value that should
+rmain unchanges throught the executin of the framework
+
+Instead of hardcoding URL's, credntials, timeouts, locators, testData, configuration valuewe maintain
+in seprate constant file

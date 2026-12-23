@@ -1,0 +1,72 @@
+2026-12-16 08:18:55 ℹ [INFO] Navigated to: https://www.facebook.com/
+2026-12-16 08:18:55 ℹ [INFO] Navigated to: https://www.facebook.com/
+2026-12-16 08:18:55 ℹ [INFO] Navigated to: https://www.facebook.com/
+2026-12-16 08:18:59 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:177:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/LoginFunc.spec.js:44:5
+2026-12-16 08:19:10 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:177:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/LoginFunc.spec.js:27:5
+2026-12-16 08:19:11 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:177:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/LoginFunc.spec.js:35:5
+2026-12-16 08:19:29 ℹ [INFO] Navigated to: https://www.saucedemo.com/
+2026-12-16 08:19:29 ℹ [INFO] Navigated to: https://www.saucedemo.com/
+2026-12-16 08:19:29 ℹ [INFO] Navigated to: https://www.saucedemo.com/
+2026-12-16 08:19:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:19:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:19:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:19:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:19:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:19:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:19:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:19:30 ℹ [INFO] Submitted login form
+2026-12-16 08:19:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:19:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:19:30 ℹ [INFO] Submitted login form
+2026-12-16 08:19:30 ℹ [INFO] Submitted login form
+2026-12-16 08:19:30 ℹ [INFO] Opened login page: https://www.saucedemo.com/inventory.html
+2026-12-16 08:22:25 ℹ [INFO] Navigated to: https://www.saucedemo.com/
+2026-12-16 08:22:26 ℹ [INFO] Navigated to: https://www.saucedemo.com/
+2026-12-16 08:22:26 ℹ [INFO] Navigated to: https://www.saucedemo.com/
+2026-12-16 08:22:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:22:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:22:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:22:26 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:22:26 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:22:26 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:22:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:22:27 ℹ [INFO] Submitted login form
+2026-12-16 08:22:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:22:27 ℹ [INFO] Submitted login form
+2026-12-16 08:22:27 ℹ [INFO] Opened login page: https://www.saucedemo.com/inventory.html
+2026-12-16 08:22:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:22:27 ℹ [INFO] Submitted login form
+2026-12-16 08:40:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:40:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:40:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:40:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:40:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:40:33 ℹ [INFO] Submitted login form
+2026-12-16 08:40:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:40:33 ℹ [INFO] Submitted login form
+2026-12-16 08:40:33 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 08:40:33 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 08:40:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 08:40:33 ℹ [INFO] Submitted login form
+2026-12-16 08:40:33 ℹ [INFO] Opened login page: https://www.saucedemo.com/inventory.html
